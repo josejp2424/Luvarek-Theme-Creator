@@ -1,0 +1,15 @@
+# Local build and package output
+/build/
+/build-*/
+/output/
+/CMakeUserPresets.json
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+*.deb
+*.o
+*.pyc
+__pycache__/
+*~

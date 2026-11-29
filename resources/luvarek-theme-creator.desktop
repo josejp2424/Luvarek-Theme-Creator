@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Luvarek Theme Creator
+Name[es]=Luvarek Theme Creator
+Comment=Create and edit desktop themes
+Comment[es]=Crear y editar temas de escritorio
+Exec=luvarek-theme-creator
+Icon=luvarek-theme-creator
+Terminal=false
+Categories=Settings;Utility;DesktopSettings;
+StartupNotify=true

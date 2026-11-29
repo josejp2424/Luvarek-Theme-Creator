@@ -1,0 +1,88 @@
+key|es|pt|fr|de|it|ca|hu|ru|ar|ja|zh
+New|Nuevo|Novo|Nouveau|Neu|Nuovo|Nou|Új|Новый|جديد|新規|新建
+Open theme|Abrir tema|Abrir tema|Ouvrir un thème|Thema öffnen|Apri tema|Obre tema|Téma megnyitása|Открыть тему|فتح سمة|テーマを開く|打开主题
+Export theme|Exportar tema|Exportar tema|Exporter le thème|Thema exportieren|Esporta tema|Exporta tema|Téma exportálása|Экспорт темы|تصدير السمة|テーマをエクスポート|导出主题
+Install theme|Instalar tema|Instalar tema|Installer le thème|Thema installieren|Installa tema|Instal·la tema|Téma telepítése|Установить тему|تثبيت السمة|テーマをインストール|安装主题
+Information|Información|Informações|Informations|Informationen|Informazioni|Informació|Információ|Информация|معلومات|情報|信息
+Colors|Colores|Cores|Couleurs|Farben|Colori|Colors|Színek|Цвета|الألوان|色|颜色
+Icons and cursors|Iconos y cursores|Ícones e cursores|Icônes et curseurs|Symbole und Zeiger|Icone e cursori|Icones i cursors|Ikonok és kurzorok|Значки и курсоры|الأيقونات والمؤشرات|アイコンとカーソル|图标和光标
+Windows and Picom|Ventanas y Picom|Janelas e Picom|Fenêtres et Picom|Fenster und Picom|Finestre e Picom|Finestres i Picom|Ablakok és Picom|Окна и Picom|النوافذ وPicom|ウィンドウとPicom|窗口与 Picom
+Panel|Panel|Painel|Panneau|Leiste|Pannello|Tauler|Panel|Панель|اللوحة|パネル|面板
+Menu and notifications|Menú y notificaciones|Menu e notificações|Menu et notifications|Menü und Benachrichtigungen|Menu e notifiche|Menú i notificacions|Menü és értesítések|Меню и уведомления|القائمة والإشعارات|メニューと通知|菜单和通知
+Wallpaper|Fondo de pantalla|Papel de parede|Fond d’écran|Hintergrundbild|Sfondo|Fons de pantalla|Háttérkép|Обои|خلفية الشاشة|壁紙|壁纸
+About|Acerca de|Sobre|À propos|Über|Informazioni|Quant a|Névjegy|О программе|حول|バージョン情報|关于
+Live preview|Vista previa en vivo|Prévia ao vivo|Aperçu en direct|Live-Vorschau|Anteprima dal vivo|Previsualització en directe|Élő előnézet|Предпросмотр|معاينة مباشرة|ライブプレビュー|实时预览
+Preview|Vista previa|Prévia|Aperçu|Vorschau|Anteprima|Previsualització|Előnézet|Предпросмотр|معاينة|プレビュー|预览
+Name|Nombre|Nome|Nom|Name|Nome|Nom|Név|Имя|الاسم|名前|名称
+Theme ID|ID del tema|ID do tema|ID du thème|Thema-ID|ID del tema|ID del tema|Témaazonosító|ID темы|معرّف السمة|テーマID|主题 ID
+Author|Autor|Autor|Auteur|Autor|Autore|Autor|Szerző|Автор|المؤلف|作者|作者
+Version|Versión|Versão|Version|Version|Versione|Versió|Verzió|Версия|الإصدار|バージョン|版本
+Description|Descripción|Descrição|Description|Beschreibung|Descrizione|Descripció|Leírás|Описание|الوصف|説明|描述
+License|Licencia|Licença|Licence|Lizenz|Licenza|Llicència|Licenc|Лицензия|الترخيص|ライセンス|许可证
+Original theme|Tema original|Tema original|Thème original|Originalthema|Tema originale|Tema original|Eredeti téma|Исходная тема|السمة الأصلية|元のテーマ|原始主题
+Original author|Autor original|Autor original|Auteur original|Originalautor|Autore originale|Autor original|Eredeti szerző|Исходный автор|المؤلف الأصلي|元の作者|原作者
+Original license|Licencia original|Licença original|Licence originale|Originallizenz|Licenza originale|Llicència original|Eredeti licenc|Исходная лицензия|الترخيص الأصلي|元のライセンス|原许可证
+Source URL|URL de origen|URL de origem|URL source|Quell-URL|URL sorgente|URL d’origen|Forrás URL|URL источника|رابط المصدر|ソースURL|来源 URL
+Installed GTK3 theme|Tema GTK3 instalado|Tema GTK3 instalado|Thème GTK3 installé|Installiertes GTK3-Thema|Tema GTK3 installato|Tema GTK3 instal·lat|Telepített GTK3-téma|Установленная тема GTK3|سمة GTK3 المثبتة|インストール済みGTK3テーマ|已安装的 GTK3 主题
+Import GTK3 colors|Importar colores GTK3|Importar cores GTK3|Importer les couleurs GTK3|GTK3-Farben importieren|Importa colori GTK3|Importa colors GTK3|GTK3-színek importálása|Импорт цветов GTK3|استيراد ألوان GTK3|GTK3の色を読み込む|导入 GTK3 颜色
+Use system palette|Usar paleta del sistema|Usar paleta do sistema|Utiliser la palette système|Systempalette verwenden|Usa tavolozza di sistema|Usa la paleta del sistema|Rendszerpaletta használata|Палитра системы|استخدام لوحة النظام|システムパレットを使う|使用系统调色板
+Export GTK3 theme|Exportar tema GTK3|Exportar tema GTK3|Exporter le thème GTK3|GTK3-Thema exportieren|Esporta tema GTK3|Exporta tema GTK3|GTK3-téma exportálása|Экспорт темы GTK3|تصدير سمة GTK3|GTK3テーマをエクスポート|导出 GTK3 主题
+Export Qt6 palette|Exportar paleta Qt6|Exportar paleta Qt6|Exporter la palette Qt6|Qt6-Palette exportieren|Esporta tavolozza Qt6|Exporta paleta Qt6|Qt6-paletta exportálása|Экспорт палитры Qt6|تصدير لوحة Qt6|Qt6パレットをエクスポート|导出 Qt6 调色板
+Icon theme|Tema de iconos|Tema de ícones|Thème d’icônes|Symbolthema|Tema icone|Tema d’icones|Ikontéma|Тема значков|سمة الأيقونات|アイコンテーマ|图标主题
+Cursor theme|Tema de cursores|Tema de cursores|Thème de curseurs|Zeigerthema|Tema cursori|Tema de cursors|Kurzortéma|Тема курсоров|سمة المؤشر|カーソルテーマ|光标主题
+System default|Predeterminado del sistema|Padrão do sistema|Par défaut du système|Systemstandard|Predefinito di sistema|Per defecte del sistema|Rendszer alapértéke|По умолчанию|افتراضي النظام|システム既定|系统默认
+Create Neon variant|Crear variante Neon|Criar variante Neon|Créer une variante Neon|Neon-Variante erstellen|Crea variante Neon|Crea variant Neon|Neon-változat készítése|Создать вариант Neon|إنشاء نسخة Neon|Neonの派生を作成|创建 Neon 变体
+Export icon variant|Exportar variante de iconos|Exportar variante de ícones|Exporter la variante d’icônes|Symbolvariante exportieren|Esporta variante icone|Exporta variant d’icones|Ikonváltozat exportálása|Экспорт варианта значков|تصدير نسخة الأيقونات|アイコンの派生をエクスポート|导出图标变体
+Variant name|Nombre de variante|Nome da variante|Nom de la variante|Variantenname|Nome variante|Nom de variant|Változat neve|Имя варианта|اسم النسخة|派生名|变体名称
+Choose color|Elegir color|Escolher cor|Choisir une couleur|Farbe wählen|Scegli colore|Tria color|Szín kiválasztása|Выбрать цвет|اختيار لون|色を選択|选择颜色
+Window buttons|Botones de ventana|Botões da janela|Boutons de fenêtre|Fensterknöpfe|Pulsanti finestra|Botons de finestra|Ablakgombok|Кнопки окна|أزرار النافذة|ウィンドウボタン|窗口按钮
+Title height|Altura del título|Altura do título|Hauteur du titre|Titelhöhe|Altezza titolo|Alçada del títol|Címsor magassága|Высота заголовка|ارتفاع العنوان|タイトルの高さ|标题高度
+Border width|Ancho del borde|Largura da borda|Largeur de bordure|Rahmenbreite|Larghezza bordo|Amplada de vora|Szegély szélessége|Ширина рамки|عرض الإطار|枠の幅|边框宽度
+Corner radius|Radio de esquinas|Raio dos cantos|Rayon des coins|Eckenradius|Raggio angoli|Radi de cantonades|Sarokkerekítés|Радиус углов|نصف قطر الزوايا|角の半径|圆角半径
+Include panel layout|Incluir diseño del panel|Incluir layout do painel|Inclure la disposition du panneau|Leistenlayout einschließen|Includi layout pannello|Inclou disposició del tauler|Panel elrendezésével|Включить раскладку панели|تضمين تخطيط اللوحة|パネル配置を含める|包含面板布局
+Panel position|Posición del panel|Posição do painel|Position du panneau|Leistenposition|Posizione pannello|Posició del tauler|Panel helyzete|Положение панели|موضع اللوحة|パネルの位置|面板位置
+Panel height|Altura del panel|Altura do painel|Hauteur du panneau|Leistenhöhe|Altezza pannello|Alçada del tauler|Panel magassága|Высота панели|ارتفاع اللوحة|パネルの高さ|面板高度
+Icon size|Tamaño de icono|Tamanho do ícone|Taille des icônes|Symbolgröße|Dimensione icone|Mida de la icona|Ikonméret|Размер значков|حجم الأيقونة|アイコンサイズ|图标大小
+Include menu preset|Incluir preset del menú|Incluir predefinição do menu|Inclure le préréglage du menu|Menüvorlage einschließen|Includi preset menu|Inclou predefinit del menú|Menüsablonnal|Включить пресет меню|تضمين إعداد القائمة|メニュー設定を含める|包含菜单预设
+Menu layout|Diseño del menú|Layout do menu|Disposition du menu|Menülayout|Layout menu|Disposició del menú|Menü elrendezése|Раскладка меню|تخطيط القائمة|メニュー配置|菜单布局
+Menu width|Ancho del menú|Largura do menu|Largeur du menu|Menübreite|Larghezza menu|Amplada del menú|Menü szélessége|Ширина меню|عرض القائمة|メニュー幅|菜单宽度
+Menu height|Altura del menú|Altura do menu|Hauteur du menu|Menühöhe|Altezza menu|Alçada del menú|Menü magassága|Высота меню|ارتفاع القائمة|メニューの高さ|菜单高度
+Notification theme|Tema de notificaciones|Tema de notificações|Thème de notifications|Benachrichtigungsthema|Tema notifiche|Tema de notificacions|Értesítéstéma|Тема уведомлений|سمة الإشعارات|通知テーマ|通知主题
+Choose image|Elegir imagen|Escolher imagem|Choisir une image|Bild auswählen|Scegli immagine|Tria imatge|Kép kiválasztása|Выбрать изображение|اختيار صورة|画像を選択|选择图片
+Select output folder|Elegir carpeta de salida|Escolher pasta de saída|Choisir le dossier de sortie|Ausgabeordner wählen|Scegli cartella di uscita|Tria carpeta de sortida|Kimeneti mappa kiválasztása|Выбрать папку вывода|اختيار مجلد الإخراج|出力フォルダーを選択|选择输出目录
+Home|Inicio|Início|Accueil|Persönlicher Ordner|Home|Inici|Saját mappa|Домой|المنزل|ホーム|主目录
+Documents|Documentos|Documentos|Documents|Dokumente|Documenti|Documents|Dokumentumok|Документы|المستندات|文書|文档
+Pictures|Imágenes|Imagens|Images|Bilder|Immagini|Imatges|Képek|Изображения|الصور|画像|图片
+Text field|Campo de texto|Campo de texto|Champ de texte|Textfeld|Campo di testo|Camp de text|Szövegmező|Текстовое поле|حقل نصي|テキスト欄|文本框
+Option|Opción|Opção|Option|Option|Opzione|Opció|Lehetőség|Параметр|خيار|オプション|选项
+Selected item|Elemento seleccionado|Item selecionado|Élément sélectionné|Ausgewähltes Element|Elemento selezionato|Element seleccionat|Kijelölt elem|Выбранный элемент|العنصر المحدد|選択項目|选中项目
+Disabled|Deshabilitado|Desativado|Désactivé|Deaktiviert|Disabilitato|Desactivat|Letiltva|Отключено|معطل|無効|已禁用
+My theme|Mi tema|Meu tema|Mon thème|Mein Thema|Il mio tema|El meu tema|Saját téma|Моя тема|سمتي|マイテーマ|我的主题
+Unsaved changes|Cambios sin guardar|Alterações não salvas|Modifications non enregistrées|Ungespeicherte Änderungen|Modifiche non salvate|Canvis sense desar|Mentetlen módosítások|Несохранённые изменения|تغييرات غير محفوظة|未保存の変更|未保存的更改
+Discard unsaved changes?|¿Descartar los cambios sin guardar?|Descartar alterações não salvas?|Ignorer les modifications non enregistrées ?|Ungespeicherte Änderungen verwerfen?|Scartare le modifiche non salvate?|Descartar els canvis sense desar?|Eldobja a mentetlen módosításokat?|Отбросить несохранённые изменения?|تجاهل التغييرات غير المحفوظة؟|未保存の変更を破棄しますか？|放弃未保存的更改？
+Theme exported|Tema exportado|Tema exportado|Thème exporté|Thema exportiert|Tema esportato|Tema exportat|Téma exportálva|Тема экспортирована|تم تصدير السمة|テーマをエクスポートしました|主题已导出
+Window|Ventana|Janela|Fenêtre|Fenster|Finestra|Finestra|Ablak|Окно|النافذة|ウィンドウ|窗口
+WindowText|Texto de ventana|Texto da janela|Texte de fenêtre|Fenstertext|Testo finestra|Text de finestra|Ablakszöveg|Текст окна|نص النافذة|ウィンドウ文字|窗口文字
+Base|Fondo de campos|Fundo dos campos|Fond des champs|Feldhintergrund|Sfondo campi|Fons de camps|Mezőháttér|Фон полей|خلفية الحقول|入力欄背景|输入框背景
+AlternateBase|Fondo alternativo|Fundo alternativo|Fond alternatif|Alternativer Hintergrund|Sfondo alternativo|Fons alternatiu|Váltakozó háttér|Чередующийся фон|خلفية بديلة|交互の背景|交替背景
+Text|Texto|Texto|Texte|Text|Testo|Text|Szöveg|Текст|النص|文字|文字
+Button|Botón|Botão|Bouton|Schaltfläche|Pulsante|Botó|Gomb|Кнопка|زر|ボタン|按钮
+ButtonText|Texto de botón|Texto do botão|Texte du bouton|Schaltflächentext|Testo pulsante|Text del botó|Gombszöveg|Текст кнопки|نص الزر|ボタン文字|按钮文字
+Highlight|Selección|Seleção|Sélection|Auswahl|Selezione|Selecció|Kijelölés|Выделение|التحديد|選択|选中颜色
+HighlightedText|Texto seleccionado|Texto selecionado|Texte sélectionné|Auswahltext|Testo selezionato|Text seleccionat|Kijelölt szöveg|Выделенный текст|النص المحدد|選択文字|选中文字
+ToolTipBase|Fondo de ayuda|Fundo da dica|Fond d’infobulle|Tooltip-Hintergrund|Sfondo tooltip|Fons d’ajuda|Buboréksúgó háttere|Фон подсказки|خلفية التلميح|ツールチップ背景|提示背景
+ToolTipText|Texto de ayuda|Texto da dica|Texte d’infobulle|Tooltip-Text|Testo tooltip|Text d’ajuda|Buboréksúgó szövege|Текст подсказки|نص التلميح|ツールチップ文字|提示文字
+Link|Enlace|Link|Lien|Link|Collegamento|Enllaç|Hivatkozás|Ссылка|رابط|リンク|链接
+LinkVisited|Enlace visitado|Link visitado|Lien visité|Besuchter Link|Link visitato|Enllaç visitat|Látogatott hivatkozás|Посещённая ссылка|رابط تمت زيارته|訪問済みリンク|已访问链接
+BrightText|Texto brillante|Texto brilhante|Texte lumineux|Heller Text|Testo luminoso|Text brillant|Világos szöveg|Яркий текст|نص ساطع|明るい文字|亮色文字
+Light|Claro|Claro|Clair|Hell|Chiaro|Clar|Világos|Светлый|فاتح|明色|浅色
+Midlight|Medio claro|Meio claro|Mi-clair|Mittelhell|Medio chiaro|Mig clar|Középvilágos|Полусветлый|متوسط فاتح|中間明色|中浅色
+Mid|Medio|Médio|Moyen|Mittel|Medio|Mig|Közepes|Средний|متوسط|中間色|中间色
+Dark|Oscuro|Escuro|Sombre|Dunkel|Scuro|Fosc|Sötét|Тёмный|داكن|暗色|深色
+Shadow|Sombra|Sombra|Ombre|Schatten|Ombra|Ombra|Árnyék|Тень|ظل|影|阴影
+PlaceholderText|Texto de marcador|Texto de placeholder|Texte indicatif|Platzhaltertext|Testo segnaposto|Text de marcador|Helyőrző szöveg|Текст-заполнитель|نص العنصر النائب|プレースホルダー文字|占位文字
+DisabledText|Texto deshabilitado|Texto desativado|Texte désactivé|Deaktivierter Text|Testo disabilitato|Text desactivat|Letiltott szöveg|Неактивный текст|نص معطل|無効な文字|禁用文字
+left|Izquierda|Esquerda|Gauche|Links|Sinistra|Esquerra|Bal|Слева|يسار|左|左
+right|Derecha|Direita|Droite|Rechts|Destra|Dreta|Jobb|Справа|يمين|右|右
+bottom|Abajo|Inferior|Bas|Unten|In basso|A baix|Alul|Снизу|أسفل|下|底部
+top|Arriba|Superior|Haut|Oben|In alto|A dalt|Felül|Сверху|أعلى|上|顶部
