@@ -24,7 +24,13 @@ struct GlobalTheme
     QJsonObject decoration; // title_height, border, buttons ("left"/"right"), corner_radius
     QJsonObject panel;      // position, height, icon_size (optional)
     QJsonObject menu;       // a menu preset: name, layout, window, colors (optional)
-        QString icons, cursor, notifications;
+    QString icons, cursor, notifications;
+    // LUVAREK 0.1.4+: an installed GTK3 theme used instead of the one generated from colors.
+    QString gtkTheme;
+    // 1.2.0: the Luvarek Dock (see docktheme.hpp), empty when the theme has none.
+    QJsonObject dock;
+    // 1.2.0: top-level keys this version does not know, kept so saving never loses them.
+    QJsonObject extra;
     // dev29: {"es": {"name": "…", "description": "…"}, "pt_BR": {…}}; name and description
     // above are the English (or original) text.
     QJsonObject translations;

@@ -1,6 +1,9 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-// Pure manifest subset of LUVAREK dev35; no desktop service dependencies.
+// Pure manifest subset of LUVAREK 0.1.6-dev19 (plus the 1.2.0 "dock" section); no desktop
+// service dependencies.
 #include "globaltheme.hpp"
+#include "docktheme.hpp"
+#include "native/decorations.hpp"
 #include <QRegularExpression>
 #include <QHash>
 #include <QFileInfo>
@@ -176,14 +179,19 @@ QString GlobalTheme::displayDescription(const QString &locale) const
 }
 QJsonObject GlobalTheme::toJson() const
 {
-    QJsonObject o{{"format", 2},
-                  {"id", id},
-                  {"name", name},
-                  {"version", version},
-                  {"author", author},
-                  {"license", license},
-                  {"description", description},
-                  {"colors", completeColors(colors)}};
+    // 1.2.0: keys this version does not know (a newer Luvarek, a hand-edited theme) are
+    // written back unchanged; the known ones below take precedence.
+    QJsonObject o = extra;
+    for (const auto &[k, v] : std::initializer_list<std::pair<const char *, QJsonValue>>{
+             {"format", 2},
+             {"id", id},
+             {"name", name},
+             {"version", version},
+             {"author", author},
+             {"license", license},
+             {"description", description},
+             {"colors", completeColors(colors)}})
+        o.insert(QLatin1String(k), v);
     if (!basedOn.isEmpty())
         o.insert("based_on", basedOn);
     if (!decoration.isEmpty())
@@ -196,10 +204,14 @@ QJsonObject GlobalTheme::toJson() const
         o.insert("icons", icons);
     if (!cursor.isEmpty())
         o.insert("cursor", cursor);
+    if (!gtkTheme.isEmpty())
+        o.insert("gtk_theme", gtkTheme);
     if (!notifications.isEmpty())
         o.insert("notifications", notifications);
     if (!translations.isEmpty())
         o.insert("translations", translations);
+    if (!dock.isEmpty())
+        o.insert("dock", dock);
     return o;
 }
 std::optional<GlobalTheme> GlobalTheme::fromJson(const QJsonObject &o, QString *error)
@@ -254,13 +266,33 @@ std::optional<GlobalTheme> GlobalTheme::fromJson(const QJsonObject &o, QString *
         if (!colorPattern().match(it.value().toString()).hasMatch())
             return fail(QStringLiteral("theme.json: colour \"%1\" is not #rrggbb").arg(it.key()));
     t.decoration = o.value("decoration").toObject();
+    // As LUVAREK 0.1.6-dev19: a theme with a bad decoration id is rejected there.
+    if (t.decoration.contains("style") && !validDecorationId(t.decoration.value("style").toString()))
+        return fail(QStringLiteral("theme.json: decoration.style must be a decoration id"));
     t.panel = o.value("panel").toObject();
     t.menu = o.value("menu").toObject();
     auto name = [](const QString &v)
     { return v.contains('/') || v.contains("..") ? QString() : v.left(80); };
     t.icons = name(o.value("icons").toString());
     t.cursor = name(o.value("cursor").toString());
+    t.gtkTheme = name(o.value("gtk_theme").toString());
     t.notifications = o.value("notifications").toString().left(30);
+    // 1.2.0: the Luvarek Dock, stored normalised (clamped, unknown choices replaced).
+    if (o.contains("dock"))
+    {
+        QString why;
+        const auto d = DockTheme::fromJson(o.value("dock"), &why);
+        if (!d)
+            return fail(why);
+        t.dock = d->toJson();
+    }
+    static const QStringList known{"format", "id", "name", "version", "author", "license",
+                                   "description", "based_on", "translations", "colors",
+                                   "decoration", "panel", "menu", "icons", "cursor",
+                                   "gtk_theme", "notifications", "dock"};
+    for (auto it = o.begin(); it != o.end(); ++it)
+        if (!known.contains(it.key()))
+            t.extra.insert(it.key(), it.value());
     return t;
 }
 

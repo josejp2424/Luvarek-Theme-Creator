@@ -18,7 +18,7 @@
 
 ## About
 
-Luvarek Theme Creator is a native C++20 and Qt6 application for creating, editing and sharing desktop themes. It brings GTK3 color import, Qt6 palettes and Luvarek global theme settings together in one editor, with a live preview using native Qt widgets.
+Luvarek Theme Creator is a native C++20 and Qt6 application for creating, editing and sharing desktop themes. It brings GTK3 color import, Qt6 palettes, Luvarek global theme settings and the Luvarek Dock together in one editor, with a live preview using native Qt widgets and a picture of the desktop with its panel or Dock.
 
 The editor is an independent application developed by Essora Project. You can run it without installing LUVAREK itself. Applying a Luvarek global theme requires a compatible installation of [LUVAREK Desktop Environment](https://github.com/josejp2424/luvarek-desktop).
 
@@ -28,7 +28,10 @@ The editor is an independent application developed by Essora Project. You can ru
 - Import named colors from installed GTK3 themes using an isolated GTK3 probe.
 - Customize 21 palette roles and preview buttons, lists, entries, sliders, progress bars and other native Qt controls.
 - Select installed icon and cursor themes.
-- Configure supported window decorations, panel layout, menu and notification settings.
+- Configure supported window decorations, panel layout and style, menu and notification settings.
+- Include the **Luvarek Dock** (1.2.0): icon shape, magnification, categories, indicators, Genesis, the appearance of each module (background, frame, opacity, radius, spacing, magnification, Frost) and, optionally, its layout (mode, presentation, position). A new theme takes the Dock of a session that uses it.
+- Choose an installed GTK3 theme for applications instead of the one generated from the colors.
+- Keep every part of an opened theme that this version does not edit (unknown keys, panel keys).
 - Include an optional wallpaper asset when sharing a global theme.
 - Export global theme archives and install them for the current user without overwriting existing theme IDs.
 - Export standalone GTK3 themes based on adw-gtk3, or format-1 Qt6 palette JSON files.
@@ -47,7 +50,7 @@ Requirements:
 On Debian or Devuan with system Qt, install the build dependencies as root:
 
 ```bash
-apt install build-essential cmake qt6-base-dev libarchive-dev dpkg-dev
+apt install build-essential cmake qt6-base-dev qt6-svg-dev libarchive-dev dpkg-dev
 ```
 
 Then build from the project directory:
@@ -79,7 +82,7 @@ The build also accepts `Qt6_DIR`, `CMAKE_PREFIX_PATH`, `QT_PREFIX`, `BUILD_DIR`,
 Successful Debian builds place the package in:
 
 ```text
-output/luvarek-theme-creator_1.0.0_<arch>.deb
+output/luvarek-theme-creator_1.1.0_<arch>.deb
 ```
 
 Alternatively, after building, install with appropriate permissions:
@@ -102,6 +105,7 @@ Run `luvarek-theme-creator` from the application menu or terminal (use the full 
 2. Enter its name, ID, author, version, description and license. For derivative work, retain the original credits, license and source URL.
 3. Import an installed GTK3 theme's named colors or edit the palette manually. The Qt preview updates as you work.
 4. Select icons and cursors, adjust the supported desktop settings and optionally choose a wallpaper.
+   If your Luvarek session uses the Dock (Dock only, or Panel and dock), **New** already includes it; review it on the **Luvarek Dock** page.
 5. Export the theme to share it, or install it for your current user. Open **Luvarek Config → Global themes** in a compatible LUVAREK session to apply it.
 
 ### Export formats
@@ -115,19 +119,21 @@ Run `luvarek-theme-creator` from the application menu or terminal (use the full 
 
 ## Compatibility and current limits
 
-This first release uses the global theme model from LUVAREK 0.1.0-dev35. GTK3 import extracts named colors; it does not convert arbitrary GTK CSS into Qt styles. The preview illustrates the selected palette and is not a running copy of the desktop. Qt palette JSON requires a compatible loader, and GTK3 export does not generate GTK4 themes.
+This release follows the global theme format of LUVAREK 0.1.6-dev19 and adds the `dock` section described in [docs/dock-theme-format.md](docs/dock-theme-format.md). GTK3 import extracts named colors; it does not convert arbitrary GTK CSS into Qt styles. The preview illustrates the selected palette, panel and Dock; it is not a running copy of the desktop. Qt palette JSON requires a compatible loader, and GTK3 export does not generate GTK4 themes.
+
+**The Dock is not applied by LUVAREK 0.1.6-dev19.** That version validates, installs and lists a theme with a `dock` section (verified with its `luvarek-theme validate --catalog`, `install` and `apply`), but its apply step has no Dock part, so the Dock settings stay as they were. Exporting such a theme again from Luvarek Config also drops the section. The list of what Luvarek needs is at the end of docs/dock-theme-format.md.
 
 Global theme archives contain data only and are limited to 20 MiB of uncompressed content and 200 entries. Installed icon and cursor themes are referenced by name, not bundled. The original themes or separately exported variants must be installed on the destination system. Neon variants require an installed Neon-Luvarek with `LICENSE` and `AUTHORS` and recolor only supported Luvarek-green icons.
 
-In LUVAREK dev35, the format-2 loader does not apply embedded wallpapers, independent widget or panel colors, logout backgrounds, cursor size or arbitrary Picom settings. The editor can share a wallpaper asset, but these other settings are not implemented as global theme controls. Panel and menu colors follow the main palette; inactive colors are derived from it.
+LUVAREK applies the theme wallpaper only when "Apply theme wallpaper" is checked in Config → Global themes. Independent widget or panel colors, logout backgrounds, cursor size and compositor settings are not global theme controls. Panel, Dock and menu colors follow the main palette; inactive colors are derived from it.
 
 ## Languages
 
-Main interface labels are available in English, Spanish, Portuguese, French, German, Italian, Catalan, Hungarian, Russian, Arabic, Japanese and Chinese. Some secondary warnings and technical errors still use English. Native Qt dialogs use the installed Qt translation catalogs when available.
+The interface is available in English, Spanish, Portuguese, French, German, Italian, Catalan, Hungarian, Russian, Arabic, Japanese and Chinese. The Dock page uses the same terms as Luvarek Config. Technical errors from theme validation (theme.json messages) use English. `resources/strings.tsv` is the source of the translations: `python3 tools/i18n.py update` regenerates `resources/translations.json` and `python3 tools/i18n.py check` (also a CTest test) reports missing strings. Native Qt dialogs use the installed Qt translation catalogs when available.
 
 ## Tests
 
-`./build.sh` runs CTest, including manifest, GTK CSS and archive round-trip checks and an offscreen UI smoke test. The original source preparation environment did not have Qt6 development libraries, so complete C++ compilation and desktop integration still require validation on a Qt6-equipped system.
+`./build.sh` runs CTest: manifest, GTK CSS and archive round trips; the decoration importer; the `dock` section (read from a `panel.conf` written by LUVAREK 0.1.6-dev19's own `DockSettings::write()`, JSON round trip, clamping, type errors, preservation of unknown keys); the translations; and offscreen UI tests, including that a new theme carries the Dock of a Dock session and none in a panel session. Version 1.2.0 was built and tested with Qt 6.4.2.
 
 ## License and credits
 
@@ -142,3 +148,13 @@ See [CHANGELOG.md](CHANGELOG.md) for release history.
 ---
 
 <p align="center"><strong>Essora Project</strong><br>Freedom to Create. Freedom to Explore.</p>
+
+## Decoration Studio (1.1.0)
+
+Open **Window decorations → Decoration Studio**. Installed themes are grouped Metacity first, then XFWM4 and GTK3, from XDG data roots and `~/.themes`. A generated gallery is cached for the lifetime of the dialog. Select a theme and inspect the active/inactive preview; customize button styles, replacement SVG/PNG images (square or 3/6-frame strips), caption colors, tinted backgrounds, button position, width/margin and frame geometry. Preview title bars use the LUVAREK renderer, not Metacity.
+
+Metacity support is a bounded subset of XML draw operations (rectangle, line, arc, gradient, image, include, clip, title), frame styles and simple arithmetic; unsupported operations and expressions are reported. This is not a complete Metacity interpreter: GTK custom colors fall back to the XML default when no literal CSS definition is found, frame sides and complex gradients/alpha/tiled elements may differ. XFWM4 is a partial image import; GTK3 is a palette approximation using literal CSS definitions or the current palette. Emerald import is not implemented in this release.
+
+Install a new native decoration into the current user's XDG data directory, or export a separate directory. Never overwrites an existing decoration or the original theme. Enter original author/license and confirm rights; export requires a source license file. Global themes keep the decoration ID and metrics, but do not embed decoration files; distribute the folder separately. LUVAREK 0.1.4-45 is recommended for separate inactive images, fixed caption colors and preferred metrics. Version 44 ignores these optional fields.
+
+Qt6 Svg and Xml are required in addition to the existing Qt6 SDK; no Metacity, XFWM4, Emerald, Picom or Compiz executables are needed. The independent importer and renderer tests run through CTest.
